@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Chinmay0904/Leetcode/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/Chinmay0904/Leetcode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Chinmay0904/Leetcode/tree/master/0088-merge-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Chinmay0904/Leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Chinmay0904/Leetcode/tree/master/0020-valid-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Chinmay0904/Leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
